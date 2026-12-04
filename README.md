@@ -11,8 +11,7 @@ Permite gestionar una agenda de contactos en memoria implementando estructuras d
 
 ## Instrucciones de instalación y compilación
 ```bash
-git clone <URL_DE_TU_REPOSITORIO_GITHUB>
-cd <NOMBRE_DEL_REPOSITORIO>
+git clone [https://github.com/AidanGuevara12/gestor-agenda-contactos-cpp.git](https://github.com/AidanGuevara12/gestor-agenda-contactos-cpp.git)
+cd gestor-agenda-contactos-cpp
 g++ -std=c++17 -Wall -Wextra main.cpp -o agenda
 ./agenda
-```
